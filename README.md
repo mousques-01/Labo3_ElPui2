@@ -18,14 +18,14 @@ Ce dépôt contient les modèles de simulation (**PLECS**), les scripts d'initia
 
 | Paramètre | Symbole | Valeur | Unité |
 | :--- | :---: | :---: | :---: |
-| **Puissance nominale** | \(P_{nom}\) | `1000` | \(\text{W}\) |
-| **Tensions nominales (Entrée / Sortie)** | \(U_1\), \(U_2\) | `150` | \(\text{V}\) |
-| **Fréquence de découpage** | \(f_{sw}\) | `10` | \(\text{kHz}\) |
-| **Déphasage nominal** | \(\varphi_{nom}\) | `25` | \(^\circ\) |
-| **Inductance de transfert** | \(L_\sigma\) | `134.55` | \(\mu\text{H}\) |
-| **Condensateur de sortie** | \(C_{dc}\) | `160.5` | \(\mu\text{F}\) |
-| **PI Courant (Simulation / MCU rad)** | \(K_{p,I}\) / \(K_{i,I}\) | `0.00897` / `22.43` (`0.0564` / `140.9`) | \(\text{p.u./A}\) (\(\text{rad/A}\)) |
-| **PI Tension** | \(K_{p,V}\) / \(K_{i,V}\) | `0.0561` / `6.53` | \(\text{A/V}\) / \(\text{A/(V}\cdot\text{s)}\) |
+| **Puissance nominale** | $P_{nom}$ | `1000` | W |
+| **Tensions nominales (Entrée / Sortie)** | $U_1$, $U_2$ | `150` | V) |
+| **Fréquence de découpage** | $f_{sw}$ | `10` | kHz |
+| **Déphasage nominal** | $varphi_{nom}$ | `25` | $^\circ$ |
+| **Inductance de transfert** | $L_\sigma$ | `134.55` | $\mu\text{H}$ |
+| **Condensateur de sortie** | $C_{dc}$ | `160.5` | $\mu\text{F}$ |
+| **PI Courant (Simulation / MCU rad)** | $K_{p,I}$ / $K_{i,I}$ | `0.00897` / `22.43` (`0.0564` / `140.9`) | p.u./A / rad/A |
+| **PI Tension** | $K_{p,V}$ / $K_{i,V}$ | `0.0561` / `6.53` | A/V / $\text{A/V}\cdot\text{s}$ |
 
 
 ## Structure du dépôt
