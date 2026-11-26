@@ -8,9 +8,9 @@ Ce dépôt contient les modèles de simulation (**PLECS**), les scripts d'initia
 
 ##  Objectifs du laboratoire
 
-1. **Dimensionnement analytique** des éléments passifs (\(L_\sigma\), \(C_{dc}\)) et synthèse des régulateurs PI en cascade (boucle interne de courant et boucle externe de tension) par le **critère symétrique**.
-2. **Simulation idéale (Étape 1) :** Validation de la régulation de courant seule avec sources de tension idéales en entrée et en sortie (\(U_1 = U_2 = 150\text{ V}\)).
-3. **Simulation en cascade (Étape 2) :** Régulation dynamique de la tension du bus continu secondaire face à des sauts de charge nominaux (\(1\text{ kW}\)) et des échelons de consigne (\(150\text{ V} \to 160\text{ V}\)).
+1. **Dimensionnement analytique** des éléments passifs ($L_\sigma$, $C_{dc}$) et synthèse des régulateurs PI en cascade (boucle interne de courant et boucle externe de tension) par le **critère symétrique**.
+2. **Simulation idéale (Étape 1) :** Validation de la régulation de courant seule avec sources de tension idéales en entrée et en sortie ($U_1$ = $U_2$ = 150 V).
+3. **Simulation en cascade (Étape 2) :** Régulation dynamique de la tension du bus continu secondaire face à des sauts de charge nominaux 1 kW et des échelons de consigne (150 V $\to$ 160 V).
 4. **Validation Hardware-in-the-Loop – HIL (Étape 3) :** Déploiement en temps réel de la partie puissance sur **PLECS RT-Box** et de la loi de commande sur microcontrôleur **TI C2000 (ControlCARD)**, suivi de la comparaison des performances offline et temps réel.
 
 
@@ -19,7 +19,7 @@ Ce dépôt contient les modèles de simulation (**PLECS**), les scripts d'initia
 | Paramètre | Symbole | Valeur | Unité |
 | :--- | :---: | :---: | :---: |
 | **Puissance nominale** | $P_{nom}$ | `1000` | W |
-| **Tensions nominales (Entrée / Sortie)** | $U_1$, $U_2$ | `150` | V) |
+| **Tensions nominales (Entrée / Sortie)** | $U_1$, $U_2$ | `150` | V |
 | **Fréquence de découpage** | $f_{sw}$ | `10` | kHz |
 | **Déphasage nominal** | $varphi_{nom}$ | `25` | $^\circ$ |
 | **Inductance de transfert** | $L_\sigma$ | `134.55` | $\mu\text{H}$ |
