@@ -31,7 +31,7 @@ Ce dépôt contient les modèles de simulation (**PLECS**), les scripts d'initia
 ## Structure du dépôt
 
 ```text
-├── Labo3_Elpui2.ipynb        # 📘 Notebook principal : calculs, graphiques et analyse complète du rapport
+├── Labo3_Elpui2.ipynb        # Notebook principal : calculs, graphiques et analyse complète du rapport
 ├── plecs/                    # Modèles PLECS (Simulation idéale, cascade et modèle HIL RT-Box + C2000)
 ├── matlab/                   # Scripts d'initialisation des paramètres système et régulateurs
 ├── data/                     # Exportations CSV des oscilloscopes PLECS et relevés HIL temps réel
